@@ -1,0 +1,13 @@
+# 静态媒体资源长效缓存，加快重复访问与断点拖动速度
+/media/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# 构建产物带内容哈希，可永久缓存
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# 首页 HTML 适度协商缓存，确保发布更新后及时生效
+/
+  Cache-Control: public, max-age=300, must-revalidate
+/index.html
+  Cache-Control: public, max-age=300, must-revalidate

@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>圣诗工坊 — 伴奏与歌谱制作带人声圣诗（MP3 / MP4）</title>
+    <meta
+      name="description"
+      content="只需提供伴奏音频与歌谱图片，即可制作带人声的圣诗音频（MP3）与简谱字幕视频（MP4），支持男/女独唱、多规模合唱及单声部/四声部和声。"
+    />
+    <meta name="theme-color" content="#F7F2E8" />
+    <link rel="canonical" href="https://sing.fearlesschurch.help/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="top" aria-hidden="true"></div>
+    <div class="paper-grain" aria-hidden="true"></div>
+
+    <!-- 顶部页眉 -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="圣诗工坊 返回顶部">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <rect x="2" y="2" width="28" height="28" rx="4" stroke="currentColor" stroke-width="1.2" opacity="0.55" />
+              <path d="M16 7V25M10.5 13H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              <circle cx="16" cy="21" r="2.2" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">圣诗工坊</span>
+            <span class="brand-sub">Hymn Vocal Craft</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="页面导航">
+          <a href="#examples">示例试听</a>
+          <a href="#features">特点</a>
+          <a href="#workflow">流程</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 第一屏：一句话定位与直观对照 -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow hero-stagger" style="--delay: 0ms">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span>伴奏音频 ＋ 歌谱图片 &rarr; 带人声圣诗</span>
+            </div>
+
+            <h1 class="hero-title hero-stagger" style="--delay: 60ms">
+              将一纸歌谱与伴奏，<br />
+              化作温润的<em>圣诗歌声</em>
+            </h1>
+
+            <p class="hero-lead hero-stagger" style="--delay: 120ms">
+              只需提供伴奏（MP3 / WAV）与歌谱图片（简谱或五线谱），即可制作带人声的圣诗音频（<strong>MP3</strong>）与同步简谱字幕视频（<strong>MP4</strong>），便于教会练唱、敬拜预备与诗歌留存。
+            </p>
+
+            <ul class="hero-tags hero-stagger" style="--delay: 180ms" aria-label="服务能力">
+              <li>男声 / 女声独唱</li>
+              <li>多规模合唱</li>
+              <li>单声部 / 四声部</li>
+              <li>简谱字幕视频</li>
+            </ul>
+
+            <div class="hero-actions hero-stagger" style="--delay: 240ms">
+              <a href="#examples" class="btn-primary">试听成品示例</a>
+              <a href="#workflow" class="btn-text">查看制作流程 <span aria-hidden="true">&darr;</span></a>
+            </div>
+          </div>
+
+          <!-- 第一屏右侧视觉：歌谱图片 + 伴奏音乐 -> 带人声 MP3 / 字幕 MP4 成品 -->
+          <div class="hero-visual hero-stagger" style="--delay: 120ms" aria-label="输入歌谱与伴奏音乐转化为带人声圣诗成品示意">
+            <!-- 上层：两项必备输入并列 -->
+            <div class="inputs-row">
+              <button
+                type="button"
+                class="input-card"
+                data-lightbox="/media/sheet-story.webp"
+                data-caption="输入示例 1：《有一故事傳給萬邦》传统四声部与简谱对照歌谱"
+                aria-label="放大查看输入歌谱示例《有一故事傳給萬邦》"
+              >
+                <span class="plate-tag">输入 1 · 歌谱</span>
+                <div class="input-sheet-preview">
+                  <img
+                    src="/media/thumb-story.webp"
+                    alt="有一故事傳給萬邦传统圣诗乐谱"
+                    width="600"
+                    height="850"
+                    fetchpriority="high"
+                  />
+                </div>
+                <span class="input-card-caption">简谱 / 五线谱图片</span>
+              </button>
+
+              <span class="inputs-plus" aria-hidden="true">＋</span>
+
+              <a href="#examples" class="input-card input-card-audio" aria-label="跳转试听输入伴奏与人声对比">
+                <span class="plate-tag">输入 2 · 伴奏</span>
+                <div class="input-audio-preview">
+                  <span class="audio-file-chip">
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M6 12.2V3.8L12.5 2.5V10.9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+                      <circle cx="4.3" cy="12.3" r="1.7" fill="currentColor" />
+                      <circle cx="10.8" cy="11" r="1.7" fill="currentColor" />
+                    </svg>
+                    <span>伴奏.mp3 / .wav</span>
+                  </span>
+
+                  <svg class="audio-wave-svg" viewBox="0 0 180 46" fill="none" aria-hidden="true">
+                    <line x1="0" y1="23" x2="180" y2="23" stroke="#D6C9B2" stroke-width="1" stroke-dasharray="2 2" />
+                    <g fill="#6A2326" opacity="0.82">
+                      <rect x="8" y="18" width="3" height="10" rx="1.5" />
+                      <rect x="16" y="13" width="3" height="20" rx="1.5" />
+                      <rect x="24" y="9" width="3" height="28" rx="1.5" />
+                      <rect x="32" y="15" width="3" height="16" rx="1.5" />
+                      <rect x="40" y="6" width="3" height="34" rx="1.5" />
+                      <rect x="48" y="11" width="3" height="24" rx="1.5" />
+                      <rect x="56" y="16" width="3" height="14" rx="1.5" />
+                      <rect x="64" y="8" width="3" height="30" rx="1.5" />
+                      <rect x="72" y="4" width="3" height="38" rx="1.5" />
+                      <rect x="80" y="10" width="3" height="26" rx="1.5" />
+                      <rect x="88" y="14" width="3" height="18" rx="1.5" />
+                      <rect x="96" y="7" width="3" height="32" rx="1.5" />
+                      <rect x="104" y="12" width="3" height="22" rx="1.5" />
+                      <rect x="112" y="5" width="3" height="36" rx="1.5" />
+                      <rect x="120" y="11" width="3" height="24" rx="1.5" />
+                      <rect x="128" y="16" width="3" height="14" rx="1.5" />
+                      <rect x="136" y="9" width="3" height="28" rx="1.5" />
+                      <rect x="144" y="13" width="3" height="20" rx="1.5" />
+                      <rect x="152" y="17" width="3" height="12" rx="1.5" />
+                      <rect x="160" y="14" width="3" height="18" rx="1.5" />
+                      <rect x="168" y="19" width="3" height="8" rx="1.5" />
+                    </g>
+                  </svg>
+
+                  <span class="audio-sub-note">钢琴或器乐 · 自由速度皆可</span>
+                </div>
+                <span class="input-card-caption">现有伴奏音乐</span>
+              </a>
+            </div>
+
+            <!-- 中段：合成转化指示 -->
+            <div class="flow-connector" aria-hidden="true">
+              <span class="flow-line"></span>
+              <span class="flow-pill">
+                <svg viewBox="0 0 14 14" fill="none">
+                  <path d="M7 2.2V11.3M3.5 8L7 11.5L10.5 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>逐音对齐伴奏 · 独唱 / 多声部合唱</span>
+              </span>
+              <span class="flow-line"></span>
+            </div>
+
+            <!-- 下层：输出成品（同时标明带人声 MP3 与简谱字幕 MP4） -->
+            <a href="#example-video" class="output-plate" aria-label="跳转试听与观看带人声成品示例">
+              <span class="plate-tag plate-tag-gold">输出 · 带人声成品</span>
+              <img
+                src="/media/poster-story.webp"
+                alt="有一故事傳給萬邦黑底金字简谱字幕视频画面"
+                width="1280"
+                height="720"
+                fetchpriority="high"
+              />
+              <div class="output-formats">
+                <span class="output-pill">
+                  <span class="output-icon" aria-hidden="true">&#9834;</span>
+                  <span>带人声歌曲 <strong>MP3</strong></span>
+                </span>
+                <span class="output-divider" aria-hidden="true"></span>
+                <span class="output-pill">
+                  <span class="mini-play-dot" aria-hidden="true"></span>
+                  <span>简谱字幕视频 <strong>MP4</strong></span>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 一、精选示例试听（耳听为实，紧接首屏） -->
+      <section class="section section-warm" id="examples">
+        <div class="container">
+          <header class="section-head reveal">
+            <span class="section-roman">I · Selected Works</span>
+            <h2 class="section-title">精选示例试听</h2>
+            <p class="section-desc">以下示例已压缩以加快加载；播放时点击版本按钮可<strong>同进度无缝切换</strong>，自由拖动进度条即可对比。</p>
+          </header>
+
+          <!-- 示例 01：《主请说》—— 同曲独唱与合唱多版本对比 -->
+          <article class="work-card reveal" id="example-speak">
+            <div class="work-sheet-col">
+              <button
+                type="button"
+                class="sheet-thumb"
+                data-lightbox="/media/sheet-speak.webp"
+                data-caption="《主请说》原谱：简谱单旋律，1=B♭ 4/4，共三节"
+                aria-label="放大查看《主请说》简谱原图"
+              >
+                <img
+                  src="/media/thumb-speak.webp"
+                  alt="主请说简谱原谱"
+                  width="600"
+                  height="921"
+                  loading="lazy"
+                />
+                <span class="zoom-hint">点击看原谱</span>
+              </button>
+            </div>
+
+            <div class="work-body">
+              <div class="work-meta-top">
+                <span class="work-badge">示例 01 · 独唱与合唱对比</span>
+                <span class="work-duration">3:26</span>
+              </div>
+
+              <h3 class="work-title">
+                主请说 <span class="work-title-en">Speak, O Lord</span>
+              </h3>
+              <p class="work-summary">
+                简谱单旋律，自动移调贴合即兴钢琴伴奏（B♭ &rarr; C）。可同一进度切换纯伴奏、男/女独唱及 20 / 36 人合唱。
+              </p>
+
+              <div class="audio-studio" data-player="speak" data-duration="206.65">
+                <div class="variant-tabs" role="tablist" aria-label="《主请说》版本选择">
+                  <button type="button" class="variant-btn" role="tab" aria-selected="false" data-src="/media/speak-piano.mp3" data-label="纯伴奏（钢琴）">纯伴奏</button>
+                  <button type="button" class="variant-btn is-active" role="tab" aria-selected="true" data-src="/media/speak-male.mp3" data-label="男声独唱（男高 · 气势版）">男声独唱</button>
+                  <button type="button" class="variant-btn" role="tab" aria-selected="false" data-src="/media/speak-female.mp3" data-label="女声独唱（女高 · 气势版）">女声独唱</button>
+                  <button type="button" class="variant-btn" role="tab" aria-selected="false" data-src="/media/speak-choir20.mp3" data-label="20 人合唱（齐唱）">20 人合唱</button>
+                  <button type="button" class="variant-btn" role="tab" aria-selected="false" data-src="/media/speak-choir36.mp3" data-label="36 人合唱（齐唱）">36 人合唱</button>
+                </div>
+
+                <div class="player-bar">
+                  <button type="button" class="play-btn" data-action="toggle" aria-label="播放或暂停《主请说》">
+                    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7V5zm6.5 0H17v14h-3.5V5z" /></svg>
+                  </button>
+
+                  <div class="player-track">
+                    <div class="player-info-row">
+                      <span class="now-label" data-role="label">男声独唱（男高 · 气势版）</span>
+                      <span class="player-time"><span data-role="current">0:00</span> / <span data-role="total">3:26</span></span>
+                    </div>
+                    <input type="range" class="seek-slider" min="0" max="206.65" step="0.1" value="0" aria-label="《主请说》播放进度" data-role="seek" />
+                  </div>
+                </div>
+
+                <p class="player-hint" data-role="status" hidden></p>
+                <audio preload="none" src="/media/speak-male.mp3" data-role="audio"></audio>
+              </div>
+            </div>
+          </article>
+
+          <!-- 示例 02：《照我本相》—— 四声部和声合唱 -->
+          <article class="work-card reveal" id="example-just">
+            <div class="work-sheet-col">
+              <button
+                type="button"
+                class="sheet-thumb"
+                data-lightbox="/media/sheet-just-as-i-am.webp"
+                data-caption="《照我本相》原谱：五线谱四声部大谱表，E♭ 大调 6/4，五节"
+                aria-label="放大查看《照我本相》四声部原谱"
+              >
+                <img
+                  src="/media/thumb-just-as-i-am.webp"
+                  alt="照我本相四声部五线谱原谱"
+                  width="600"
+                  height="858"
+                  loading="lazy"
+                />
+                <span class="zoom-hint">点击看原谱</span>
+              </button>
+            </div>
+
+            <div class="work-body">
+              <div class="work-meta-top">
+                <span class="work-badge">示例 02 · 四声部合唱（SATB）</span>
+                <span class="work-duration">2:43</span>
+              </div>
+
+              <h3 class="work-title">
+                照我本相 <span class="work-title-en">Just as I Am</span>
+              </h3>
+              <p class="work-summary">
+                五线谱四声部大谱表，依钢琴实际和弦微调冲突音，呈现前排女声、后排男声的教堂立体声层次。
+              </p>
+
+              <div class="audio-studio" data-player="just" data-duration="163.27">
+                <div class="variant-tabs" role="tablist" aria-label="《照我本相》合唱版本选择">
+                  <button type="button" class="variant-btn" role="tab" aria-selected="false" data-src="/media/just-piano.mp3" data-label="纯伴奏（钢琴）">纯伴奏</button>
+                  <button type="button" class="variant-btn is-active" role="tab" aria-selected="true" data-src="/media/just-choir36.mp3" data-label="36 人四声部合唱（中型教堂）">36 人四声部合唱</button>
+                  <button type="button" class="variant-btn" role="tab" aria-selected="false" data-src="/media/just-choir56.mp3" data-label="56 人四声部合唱（大教堂）">56 人大教堂合唱</button>
+                </div>
+
+                <div class="player-bar">
+                  <button type="button" class="play-btn" data-action="toggle" aria-label="播放或暂停《照我本相》">
+                    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7V5zm6.5 0H17v14h-3.5V5z" /></svg>
+                  </button>
+
+                  <div class="player-track">
+                    <div class="player-info-row">
+                      <span class="now-label" data-role="label">36 人四声部合唱（中型教堂）</span>
+                      <span class="player-time"><span data-role="current">0:00</span> / <span data-role="total">2:43</span></span>
+                    </div>
+                    <input type="range" class="seek-slider" min="0" max="163.27" step="0.1" value="0" aria-label="《照我本相》播放进度" data-role="seek" />
+                  </div>
+                </div>
+
+                <p class="player-hint" data-role="status" hidden></p>
+                <audio preload="none" src="/media/just-choir36.mp3" data-role="audio"></audio>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 深色圣堂展映区：简谱字幕视频成品 (MP4) -->
+      <section class="section-sanctuary" id="example-video">
+        <div class="container">
+          <div class="sanctuary-head reveal">
+            <span class="section-roman sanctuary-roman">II · Video Edition</span>
+            <h2 class="sanctuary-title">简谱字幕视频成品（MP4）</h2>
+            <p class="sanctuary-desc">将对齐后的简谱与歌词制成黑底金字、逐字高亮的卡拉 OK 视频，适合聚会投影与练唱。</p>
+          </div>
+
+          <!-- 视频 1：《有一故事傳給萬邦》 -->
+          <div class="video-showcase reveal">
+            <div class="video-frame-wrap">
+              <video
+                controls
+                playsinline
+                preload="metadata"
+                poster="/media/poster-story.webp"
+                width="1280"
+                height="720"
+              >
+                <source src="/media/story-karaoke.mp4" type="video/mp4" />
+                您的浏览器暂不支持 HTML5 视频播放。
+              </video>
+
+              <div class="video-caption-bar">
+                <span>黑底金字 · 逐字高亮简谱与歌词</span>
+                <span class="video-spec-note">720p 压缩版 · 约 4.8 MB · 全长 3:15</span>
+              </div>
+            </div>
+
+            <aside class="video-aside">
+              <div class="video-aside-info">
+                <span class="work-badge work-badge-gold">示例 03 · 合唱 ＋ 简谱卡拉 OK</span>
+                <h3 class="video-aside-title">
+                  有一故事傳給萬邦
+                  <span>We've a Story to Tell</span>
+                </h3>
+                <p class="video-aside-text">
+                  原谱为传统诗歌谱附简谱旋律（1=F 4/4，四节及副歌），自动移调至 D 大调伴奏，逐字同步简谱与繁体歌词高亮。
+                </p>
+              </div>
+
+              <button
+                type="button"
+                class="sheet-thumb sheet-thumb-dark"
+                data-lightbox="/media/sheet-story.webp"
+                data-caption="《有一故事傳給萬邦》原谱：传统四声部诗歌谱，上方附简谱旋律"
+                aria-label="放大查看《有一故事傳給萬邦》原谱"
+              >
+                <img
+                  src="/media/thumb-story.webp"
+                  alt="有一故事傳給萬邦原谱"
+                  width="600"
+                  height="850"
+                  loading="lazy"
+                />
+                <span class="zoom-hint">对照看原谱</span>
+              </button>
+            </aside>
+          </div>
+
+          <!-- 视频 2：《我并不知》 -->
+          <div class="video-showcase reveal">
+            <div class="video-frame-wrap">
+              <video
+                controls
+                playsinline
+                preload="metadata"
+                poster="/media/poster-know.webp"
+                width="1280"
+                height="720"
+              >
+                <source src="/media/know-karaoke.mp4" type="video/mp4" />
+                您的浏览器暂不支持 HTML5 视频播放。
+              </video>
+
+              <div class="video-caption-bar">
+                <span>黑底金字 · 逐字高亮简谱与歌词</span>
+                <span class="video-spec-note">720p 压缩版 · 约 5.8 MB · 全长 3:53</span>
+              </div>
+            </div>
+
+            <aside class="video-aside">
+              <div class="video-aside-info">
+                <span class="work-badge work-badge-gold">示例 04 · 合唱 ＋ 简谱卡拉 OK</span>
+                <h3 class="video-aside-title">
+                  我并不知
+                  <span>I Cannot Tell</span>
+                </h3>
+                <p class="video-aside-text">
+                  原谱跨两页（1=C 4/4 弱起，四节），自动合并并移调贴合 ♭B 大调伴奏，无需另配字幕即可用于主日投影与跟唱。
+                </p>
+              </div>
+
+              <button
+                type="button"
+                class="sheet-thumb sheet-thumb-dark"
+                data-lightbox="/media/sheet-know-1.webp,/media/sheet-know-2.webp"
+                data-caption="《我并不知》原谱：简谱 1=C 4/4，共两页（四节）"
+                aria-label="放大查看《我并不知》两页原谱"
+              >
+                <img
+                  src="/media/thumb-know.webp"
+                  alt="我并不知简谱原谱"
+                  width="600"
+                  height="865"
+                  loading="lazy"
+                />
+                <span class="zoom-hint">对照看原谱（共 2 页）</span>
+              </button>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 二、服务特点（合并规格与能力，精炼 4 栏） -->
+      <section class="section" id="features">
+        <div class="container">
+          <header class="section-head reveal">
+            <span class="section-roman">III · Capabilities</span>
+            <h2 class="section-title">支持哪些制作特点</h2>
+          </header>
+
+          <div class="pillars-grid">
+            <article class="pillar reveal" style="--delay: 0ms">
+              <div class="pillar-num">I</div>
+              <h3>紧贴原有伴奏</h3>
+              <p>兼容自由速度、即兴演奏、不同前奏与移调，逐音对齐钢琴拍点并规避和声冲突。</p>
+            </article>
+
+            <article class="pillar reveal" style="--delay: 60ms">
+              <div class="pillar-num">II</div>
+              <h3>独唱与多规模合唱</h3>
+              <p>提供男/女独唱（含更有张力的领唱）及 10、20、36、56 人等不同规模教堂合唱。</p>
+            </article>
+
+            <article class="pillar reveal" style="--delay: 120ms">
+              <div class="pillar-num">III</div>
+              <h3>单声部与四声部</h3>
+              <p>支持简谱、五线谱四声部；仅有旋律的谱也可按伴奏和弦编配四部，或保留齐唱。</p>
+            </article>
+
+            <article class="pillar reveal" style="--delay: 180ms">
+              <div class="pillar-num">IV</div>
+              <h3>音频与字幕视频</h3>
+              <p>交付高音质成品 MP3 与核对乐谱，亦可按需压制逐字高亮的简谱字幕视频 MP4。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 三、简要制作流程（横向四步，一眼扫完） -->
+      <section class="section section-warm" id="workflow">
+        <div class="container">
+          <header class="section-head reveal">
+            <span class="section-roman">IV · Process</span>
+            <h2 class="section-title">四步成曲</h2>
+          </header>
+
+          <ol class="steps-grid">
+            <li class="step-card reveal" style="--delay: 0ms">
+              <span class="step-num">01</span>
+              <h3>提供伴奏与歌谱</h3>
+              <p>准备 MP3 / WAV 伴奏与清晰的简谱或五线谱图片。</p>
+            </li>
+
+            <li class="step-card reveal" style="--delay: 60ms">
+              <span class="step-num">02</span>
+              <h3>录谱对齐与校音</h3>
+              <p>转录旋律、声部与多音字读音，逐音对齐伴奏拍点与和弦。</p>
+            </li>
+
+            <li class="step-card reveal" style="--delay: 120ms">
+              <span class="step-num">03</span>
+              <h3>人声演绎与混音</h3>
+              <p>按需制作独唱或合唱编制，调配空间站位与自然混响。</p>
+            </li>
+
+            <li class="step-card reveal" style="--delay: 180ms">
+              <span class="step-num">04</span>
+              <h3>复核并交付成品</h3>
+              <p>核验音准、时值与吐字，交付成品 MP3、乐谱及可选 MP4。</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <!-- 页脚说明 -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <strong>圣诗工坊</strong>
+          <span>伴奏 ＋ 歌谱 &rarr; 带人声圣诗（MP3 / MP4）</span>
+        </div>
+
+        <p class="footer-notes">
+          本页仅作功能与效果展示，示例人声为声音合成演绎而非现场录制；各圣诗原词曲、中文译词及伴奏版权归各自权利人所有。
+        </p>
+
+        <a href="#top" class="back-top" aria-label="返回页面顶部">返回顶部 &uarr;</a>
+      </div>
+    </footer>
+
+    <!-- 歌谱高清放大灯箱 -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+      <div class="lightbox-backdrop" data-close-lightbox></div>
+      <div class="lightbox-dialog">
+        <div class="lightbox-header">
+          <p id="lightbox-caption" class="lightbox-caption"></p>
+          <div class="lightbox-actions">
+            <div class="lightbox-pages" id="lightbox-pages" hidden></div>
+            <button type="button" class="lightbox-zoom-btn" id="lightbox-zoom" aria-pressed="false">放大细看</button>
+            <button type="button" class="lightbox-close" data-close-lightbox aria-label="关闭原谱预览">关闭 &times;</button>
+          </div>
+        </div>
+        <div class="lightbox-body" id="lightbox-body">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
